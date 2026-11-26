@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0"
+    />
+    <meta name="theme-color" content="#fff5f7" />
+    <title>هدیه روز مادر | کودکستان فیض الحسین (ع)</title>
+    <style>
+      /* ========== FONT: Vazirmatn (offline) ========== */
+      @font-face {
+        font-family: "Vazirmatn";
+        src: url("fonts/Vazirmatn-Regular.woff2") format("woff2");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Vazirmatn";
+        src: url("fonts/Vazirmatn-Bold.woff2") format("woff2");
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      /* ========== RESET ========== */
+      *,
+      *::before,
+      *::after {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      /* ========== ROOT PALETTE ========== */
+      :root {
+        --pink-soft: #ffe8ee;
+        --pink-mid: #ffd4de;
+        --pink-deep: #e79aab;
+        --rose: #b85b72;
+        --rose-dark: #8e3f54;
+        --cream: #fffaf5;
+        --gold: #d4a373;
+        --gold-light: #f0d9b5;
+        --text: #5c3a44;
+        --shadow: rgba(200, 120, 140, 0.18);
+      }
+
+      /* ========== BACKGROUND ========== */
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        font-family: "Vazirmatn", "Segoe UI", "Tahoma", "Arial", sans-serif;
+        color: var(--text);
+        line-height: 1.9;
+        min-height: 100vh;
+        padding: 20px 14px 40px;
+        position: relative;
+        overflow-x: hidden;
+        background: radial-gradient(
+            circle at 15% 10%,
+            rgba(255, 214, 224, 0.55) 0%,
+            transparent 45%
+          ),
+          radial-gradient(
+            circle at 85% 20%,
+            rgba(255, 232, 200, 0.5) 0%,
+            transparent 45%
+          ),
+          radial-gradient(
+            circle at 50% 100%,
+            rgba(255, 200, 220, 0.45) 0%,
+            transparent 55%
+          ),
+          linear-gradient(180deg, #fffafc 0%, #fff4f6 40%, #fff9f2 100%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      /* soft aurora blobs */
+      .aurora {
+        position: fixed;
+        border-radius: 50%;
+        filter: blur(60px);
+        opacity: 0.45;
+        pointer-events: none;
+        z-index: 0;
+        animation: auroraFloat 18s ease-in-out infinite alternate;
+      }
+      .aurora.a1 {
+        width: 260px;
+        height: 260px;
+        background: #ffb6c8;
+        top: -80px;
+        right: -60px;
+      }
+      .aurora.a2 {
+        width: 300px;
+        height: 300px;
+        background: #ffd9a8;
+        bottom: -100px;
+        left: -80px;
+        animation-delay: -6s;
+      }
+      .aurora.a3 {
+        width: 200px;
+        height: 200px;
+        background: #ffc9dd;
+        top: 40%;
+        left: -60px;
+        animation-delay: -10s;
+      }
+
+      @keyframes auroraFloat {
+        0% {
+          transform: translate(0, 0) scale(1);
+        }
+        100% {
+          transform: translate(20px, -25px) scale(1.15);
+        }
+      }
+
+      /* floating hearts */
+      .floaters {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 1;
+        overflow: hidden;
+      }
+      .floaters svg {
+        position: absolute;
+        bottom: -40px;
+        opacity: 0;
+        animation: floatUp linear infinite;
+      }
+      @keyframes floatUp {
+        0% {
+          transform: translateY(0) rotate(0deg);
+          opacity: 0;
+        }
+        12% {
+          opacity: 0.55;
+        }
+        88% {
+          opacity: 0.4;
+        }
+        100% {
+          transform: translateY(-115vh) rotate(360deg);
+          opacity: 0;
+        }
+      }
+
+      /* ========== CONTAINER ========== */
+      .wrap {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        max-width: 620px;
+        display: flex;
+        flex-direction: column;
+        gap: 26px;
+      }
+
+      /* ========== HERO ========== */
+      .hero {
+        text-align: center;
+        padding-top: 6px;
+      }
+
+      .hero-eyebrow {
+        display: inline-block;
+        font-size: 0.78rem;
+        letter-spacing: 2px;
+        color: var(--gold);
+        background: rgba(255, 255, 255, 0.7);
+        padding: 4px 16px;
+        border-radius: 999px;
+        border: 1px solid var(--gold-light);
+        margin-bottom: 14px;
+        font-weight: 700;
+      }
+
+      .hero h1 {
+        font-size: 1.55rem;
+        font-weight: 700;
+        line-height: 1.7;
+        color: var(--rose-dark);
+        margin-bottom: 22px;
+        padding: 0 6px;
+      }
+      .hero h1 .gold {
+        background: linear-gradient(
+          120deg,
+          #c98b4b 0%,
+          #e8c48f 40%,
+          #b0723a 100%
+        );
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        display: inline-block;
+      }
+
+      /* ========== PHOTO FRAME (bigger + cover centered) ========== */
+      .frame-wrap {
+        position: relative;
+        width: 260px; /* ← بزرگ‌تر شد */
+        height: 260px;
+        margin: 0 auto 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .frame-wrap::before,
+      .frame-wrap::after {
+        content: "";
+        position: absolute;
+        inset: -14px;
+        border-radius: 50%;
+        border: 2px dashed var(--pink-mid);
+        animation: spinSlow 26s linear infinite;
+        pointer-events: none;
+      }
+      .frame-wrap::after {
+        inset: -22px;
+        border: 1px solid var(--gold-light);
+        border-style: dotted;
+        animation-direction: reverse;
+        animation-duration: 34s;
+      }
+      @keyframes spinSlow {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      .frame {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        padding: 7px;
+        background: radial-gradient(
+            circle at 30% 25%,
+            #ffffff,
+            var(--pink-soft) 70%
+          ),
+          linear-gradient(145deg, var(--pink-soft), var(--pink-mid));
+        box-shadow: 0 14px 34px var(--shadow), inset 0 0 0 3px #fff,
+          inset 0 0 0 6px var(--pink-soft);
+        position: relative;
+        z-index: 2;
+        transition: transform 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.3);
+        overflow: hidden; /* لبه تمیز دایره */
+      }
+      .frame-wrap:hover .frame {
+        transform: scale(1.04) rotate(-1deg);
+      }
+
+      .frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* پر کردن کامل کادر */
+        object-position: center center; /* ← برش متقارن از مرکز تصویر */
+        border-radius: 50%;
+        border: 3px solid #fff;
+        background: linear-gradient(145deg, #fff5f8, #ffe8ee);
+        display: block;
+      }
+
+      /* corner flowers around frame */
+      .frame-flowers {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 3;
+      }
+      .frame-flowers span {
+        position: absolute;
+        font-size: 28px;
+        filter: drop-shadow(0 3px 5px rgba(200, 120, 140, 0.4));
+        animation: bob 3.4s ease-in-out infinite;
+      }
+      .frame-flowers span:nth-child(1) {
+        top: -8px;
+        right: -4px;
+        animation-delay: 0s;
+      }
+      .frame-flowers span:nth-child(2) {
+        top: 10%;
+        left: -16px;
+        animation-delay: 0.5s;
+        font-size: 24px;
+      }
+      .frame-flowers span:nth-child(3) {
+        bottom: -6px;
+        left: 6%;
+        animation-delay: 1s;
+        font-size: 26px;
+      }
+      .frame-flowers span:nth-child(4) {
+        bottom: 8%;
+        right: -14px;
+        animation-delay: 1.6s;
+        font-size: 22px;
+      }
+      @keyframes bob {
+        0%,
+        100% {
+          transform: translateY(0) rotate(0);
+        }
+        50% {
+          transform: translateY(-6px) rotate(8deg);
+        }
+      }
+
+      .name-badge {
+        display: inline-block;
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: var(--rose);
+        background: rgba(255, 255, 255, 0.85);
+        padding: 8px 34px;
+        border-radius: 999px;
+        border: 2px solid var(--pink-mid);
+        box-shadow: 0 6px 18px var(--shadow), inset 0 1px 0 #fff;
+        position: relative;
+        letter-spacing: 0.5px;
+      }
+      .name-badge::before,
+      .name-badge::after {
+        content: "✦";
+        color: var(--gold);
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 0.9rem;
+      }
+      .name-badge::before {
+        right: 10px;
+      }
+      .name-badge::after {
+        left: 10px;
+      }
+
+      /* ========== MESSAGE CARD ========== */
+      .card {
+        position: relative;
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.97),
+          rgba(255, 248, 250, 0.97)
+        );
+        border-radius: 32px;
+        padding: 38px 26px 30px;
+        box-shadow: 0 18px 40px var(--shadow), inset 0 0 0 1px #fff;
+        border: 1px solid var(--pink-soft);
+        overflow: hidden;
+      }
+      .card::before {
+        content: "";
+        position: absolute;
+        inset: 8px;
+        border-radius: 26px;
+        border: 1.5px dashed var(--pink-mid);
+        pointer-events: none;
+        opacity: 0.7;
+      }
+      .card-corner {
+        position: absolute;
+        font-size: 22px;
+        opacity: 0.75;
+        animation: bob 4s ease-in-out infinite;
+      }
+      .card-corner.tl {
+        top: 6px;
+        left: 10px;
+        animation-delay: 0s;
+      }
+      .card-corner.tr {
+        top: 6px;
+        right: 10px;
+        animation-delay: 0.8s;
+      }
+      .card-corner.bl {
+        bottom: 6px;
+        left: 10px;
+        animation-delay: 1.6s;
+      }
+      .card-corner.br {
+        bottom: 6px;
+        right: 10px;
+        animation-delay: 2.4s;
+      }
+
+      .card-body {
+        font-size: 1.02rem;
+        text-align: center;
+        line-height: 2.15;
+        color: var(--text);
+        white-space: pre-line;
+        position: relative;
+        z-index: 2;
+      }
+      .card-body .em {
+        color: var(--rose);
+        font-weight: 700;
+      }
+      .card-body .heart {
+        display: inline-block;
+        animation: beat 1.6s infinite;
+      }
+      @keyframes beat {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        25% {
+          transform: scale(1.22);
+        }
+        50% {
+          transform: scale(0.96);
+        }
+      }
+
+      /* ========== SECTION TITLE ========== */
+      .sec-title {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: var(--rose-dark);
+        margin-bottom: 6px;
+      }
+      .sec-title::before,
+      .sec-title::after {
+        content: "";
+        height: 1px;
+        width: 40px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          var(--gold),
+          transparent
+        );
+      }
+
+      /* ========== MUSIC ========== */
+      .music {
+        background: linear-gradient(
+          160deg,
+          rgba(255, 255, 255, 0.85),
+          rgba(255, 240, 244, 0.85)
+        );
+        backdrop-filter: blur(6px);
+        border-radius: 28px;
+        padding: 22px 20px;
+        border: 1px solid #fff;
+        box-shadow: 0 12px 30px var(--shadow), inset 0 1px 0 #fff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .music-sub {
+        font-size: 0.85rem;
+        color: #a2717e;
+        text-align: center;
+        margin-bottom: 2px;
+      }
+
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        max-width: 320px;
+        padding: 15px 26px;
+        font-family: inherit;
+        font-size: 1.02rem;
+        font-weight: 700;
+        color: #fff;
+        background: linear-gradient(135deg, #e79aab, #c96b84);
+        border: none;
+        border-radius: 999px;
+        cursor: pointer;
+        box-shadow: 0 10px 22px rgba(200, 110, 140, 0.35),
+          inset 0 1px 0 rgba(255, 255, 255, 0.5);
+        transition: transform 0.2s, box-shadow 0.2s;
+        position: relative;
+        overflow: hidden;
+      }
+      .btn-primary::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          120deg,
+          transparent 30%,
+          rgba(255, 255, 255, 0.5) 50%,
+          transparent 70%
+        );
+        transform: translateX(-100%);
+        animation: shine 3.5s infinite;
+      }
+      @keyframes shine {
+        0%,
+        60% {
+          transform: translateX(-100%);
+        }
+        100% {
+          transform: translateX(100%);
+        }
+      }
+      .btn-primary:active {
+        transform: scale(0.97);
+      }
+
+      .btn-ghost {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 11px 22px;
+        font-family: inherit;
+        font-size: 0.92rem;
+        font-weight: 700;
+        color: var(--rose);
+        background: #fff;
+        border: 2px solid var(--pink-mid);
+        border-radius: 999px;
+        cursor: pointer;
+        box-shadow: 0 4px 12px rgba(220, 160, 180, 0.2);
+        transition: background 0.2s, transform 0.2s;
+      }
+      .btn-ghost:active {
+        background: var(--pink-soft);
+        transform: scale(0.96);
+      }
+
+      /* ========== VOICE PLAYER ========== */
+      .voice {
+        background: linear-gradient(160deg, #fff 0%, #fff6f8 100%);
+        border-radius: 32px;
+        padding: 26px 20px 22px;
+        border: 1px solid #fff;
+        box-shadow: 0 14px 34px var(--shadow), inset 0 1px 0 #fff;
+        position: relative;
+        overflow: hidden;
+      }
+      .voice::before {
+        content: "";
+        position: absolute;
+        top: -60px;
+        right: -60px;
+        width: 160px;
+        height: 160px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(255, 210, 220, 0.6),
+          transparent 70%
+        );
+        pointer-events: none;
+      }
+
+      .voice-sub {
+        font-size: 0.88rem;
+        color: #a2717e;
+        text-align: center;
+        line-height: 1.75;
+        margin-bottom: 18px;
+        padding: 0 6px;
+      }
+
+      .player {
+        background: #fff;
+        border-radius: 26px;
+        padding: 16px 18px;
+        box-shadow: 0 6px 18px rgba(200, 140, 160, 0.15),
+          inset 0 0 0 1px var(--pink-soft);
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .row {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .play-btn {
+        width: 54px;
+        height: 54px;
+        min-width: 54px;
+        border-radius: 50%;
+        border: none;
+        cursor: pointer;
+        background: linear-gradient(135deg, #f0a3b3, #c96b84);
+        color: #fff;
+        font-size: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 8px 18px rgba(200, 110, 140, 0.4),
+          inset 0 1px 0 rgba(255, 255, 255, 0.5);
+        transition: transform 0.15s;
+      }
+      .play-btn:active {
+        transform: scale(0.9);
+      }
+
+      .track {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .bar {
+        height: 9px;
+        border-radius: 999px;
+        background: #f6dfe5;
+        position: relative;
+        cursor: pointer;
+        overflow: hidden;
+        box-shadow: inset 0 1px 2px rgba(180, 110, 130, 0.2);
+      }
+      .fill {
+        position: absolute;
+        inset: 0;
+        width: 0%;
+        border-radius: 999px;
+        background: linear-gradient(90deg, #f0a3b3, #b85b72);
+        box-shadow: 0 0 10px rgba(220, 120, 150, 0.55);
+        transition: width 0.08s linear;
+      }
+
+      .times {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.72rem;
+        font-weight: 700;
+        color: #a2717e;
+        direction: ltr;
+        padding: 0 2px;
+      }
+
+      /* ========== FOOTER ========== */
+      .footer {
+        text-align: center;
+        padding: 22px 10px 6px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+      }
+      .footer-love {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        flex-wrap: wrap;
+        font-size: 0.98rem;
+        font-weight: 700;
+        color: var(--rose);
+      }
+      .footer-love .h {
+        font-size: 1.3rem;
+        animation: beat 1.8s infinite;
+        display: inline-block;
+      }
+      .school {
+        display: inline-block;
+        font-size: 1.12rem;
+        font-weight: 700;
+        color: #a06a2f;
+        background: linear-gradient(135deg, #fff7e6, #ffe9c7);
+        padding: 10px 30px;
+        border-radius: 999px;
+        border: 2px solid var(--gold-light);
+        box-shadow: 0 8px 20px rgba(210, 170, 110, 0.25), inset 0 1px 0 #fff;
+        letter-spacing: 1px;
+        position: relative;
+      }
+      .school::before,
+      .school::after {
+        content: "✦";
+        color: var(--gold);
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 0.85rem;
+        opacity: 0.8;
+      }
+      .school::before {
+        right: 10px;
+      }
+      .school::after {
+        left: 10px;
+      }
+
+      .footer-decor {
+        display: flex;
+        gap: 16px;
+        font-size: 1.3rem;
+        opacity: 0.7;
+        margin-top: 4px;
+      }
+
+      /* ========== RESPONSIVE ========== */
+      @media (max-width: 420px) {
+        body {
+          padding: 16px 10px 30px;
+        }
+        .hero h1 {
+          font-size: 1.28rem;
+        }
+        .frame-wrap {
+          width: 220px;
+          height: 220px;
+        } /* موبایل */
+        .name-badge {
+          font-size: 1.15rem;
+          padding: 6px 26px;
+        }
+        .card {
+          padding: 32px 18px 24px;
+        }
+        .card-body {
+          font-size: 0.95rem;
+          line-height: 2.05;
+        }
+        .play-btn {
+          width: 48px;
+          height: 48px;
+          min-width: 48px;
+          font-size: 18px;
+        }
+        .school {
+          font-size: 1rem;
+          padding: 8px 22px;
+        }
+        .sec-title {
+          font-size: 1.05rem;
+        }
+      }
+      @media (min-width: 720px) {
+        .hero h1 {
+          font-size: 1.9rem;
+        }
+        .card-body {
+          font-size: 1.12rem;
+        }
+        .frame-wrap {
+          width: 300px;
+          height: 300px;
+        } /* دسکتاپ بزرگ */
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+        .aurora,
+        .floaters {
+          display: none;
+        }
+      }
+
+      audio {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Background aurora blobs -->
+    <div class="aurora a1" aria-hidden="true"></div>
+    <div class="aurora a2" aria-hidden="true"></div>
+    <div class="aurora a3" aria-hidden="true"></div>
+
+    <!-- Floating hearts -->
+    <div class="floaters" id="floaters" aria-hidden="true"></div>
+
+    <div class="wrap">
+      <!-- ===== HERO ===== -->
+      <header class="hero">
+        <span class="hero-eyebrow">تقدیم به فرشته‌ی زندگی</span>
+        <h1>به <span class="gold">مهربان‌ترین</span> فرشته‌ی زندگی‌ام</h1>
+
+        <div class="frame-wrap">
+          <div class="frame">
+            <img id="childPhoto" src="" alt="عکس کودک" loading="lazy" />
+          </div>
+          <div class="frame-flowers" aria-hidden="true">
+            <span>🌸</span>
+            <span>🌷</span>
+            <span>🌼</span>
+            <span>🌺</span>
+          </div>
+        </div>
+
+        <div class="name-badge" id="childNameDisplay">نام کودک</div>
+      </header>
+
+      <!-- ===== MESSAGE CARD ===== -->
+      <section class="card">
+        <span class="card-corner tl" aria-hidden="true">✿</span>
+        <span class="card-corner tr" aria-hidden="true">✿</span>
+        <span class="card-corner bl" aria-hidden="true">✿</span>
+        <span class="card-corner br" aria-hidden="true">✿</span>
+        <p class="card-body">
+          <span class="em">مامان قشنگم...</span>
+          تو همون فرشته‌ای هستی که خدا برای من فرستاده. با لبخندت دنیام قشنگ‌تر
+          می‌شه و با آغوشت هیچ غمی برام نمی‌مونه. شاید هنوز کوچولو باشم و نتونم
+          همه دوست داشتنم رو با کلمات بگم، اما از ته قلب کوچولوم می‌خوام بدونی
+          که <span class="em">خیلی دوستت دارم.</span> روزت مبارک، قشنگ‌ترین
+          بهونه‌ی زندگی من <span class="heart">❤️</span>
+        </p>
+      </section>
+
+      <!-- ===== MUSIC ===== -->
+      <section class="music">
+        <h2 class="sec-title">🎵 یک آهنگ نرم برای تو</h2>
+        <p class="music-sub">لمس کن تا آرامش موسیقی در دلت بپیچد</p>
+
+        <button class="btn-primary" id="musicPlayBtn" aria-label="پخش موسیقی">
+          <span aria-hidden="true">🎶</span> برای شنیدن موسیقی لمس کن
+        </button>
+        <div id="musicControls" style="display: none">
+          <button class="btn-ghost" id="musicToggleBtn">⏸️ توقف موسیقی</button>
+        </div>
+      </section>
+
+      <!-- ===== VOICE ===== -->
+      <section class="voice">
+        <h2 class="sec-title">🎙️ یک صدای کوچولو، پر از عشق</h2>
+        <p class="voice-sub">
+          مامان جان، این صدای قلب کوچولوی منه که فقط برای تو حرف می‌زنه...
+        </p>
+
+        <div class="player">
+          <div class="row">
+            <button class="play-btn" id="voicePlayPause" aria-label="پخش ویس">
+              ▶
+            </button>
+            <div class="track">
+              <div class="bar" id="progressBar">
+                <div class="fill" id="progressFill"></div>
+              </div>
+              <div class="times">
+                <span id="currentTime">0:00</span>
+                <span id="totalTime">0:00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== FOOTER ===== -->
+      <footer class="footer">
+        <div class="footer-love">
+          <span class="h">❤️</span>
+          با عشق تقدیم به تمام مادران مهربان
+          <span class="h">❤️</span>
+        </div>
+        <div class="school">کودکستان فیض الحسین (ع)</div>
+        <div class="footer-decor" aria-hidden="true"></div>
+      </footer>
+    </div>
+
+    <!-- ===== AUDIO ===== -->
+    <audio id="bgMusic" loop preload="auto">
+      <source src="background.mp3" type="audio/mpeg" />
+    </audio>
+    <audio id="voiceAudio" preload="auto">
+      <source src="voice.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script>
+      (function () {
+        "use strict";
+
+        /* ============================================================
+       ★★★  CUSTOMIZE PER CHILD — ONLY EDIT THESE 4 LINES  ★★★
+       ============================================================ */
+        const childName = "آتنا جون";
+        const childImage =
+          "https://drive.google.com/thumbnail?id=1GV5udsg_UfNB-LFUpexeUc_Up7TCkM0m&sz=w1000";
+        const voiceFile = "voice.mp3";
+        const backgroundMusicFile = "background.mp3";
+
+        /* ============================================================
+       DO NOT EDIT BELOW
+       ============================================================ */
+
+        const $ = (id) => document.getElementById(id);
+
+        const childPhoto = $("childPhoto");
+        const childNameEl = $("childNameDisplay");
+        const bgMusic = $("bgMusic");
+        const voiceAudio = $("voiceAudio");
+
+        const musicPlayBtn = $("musicPlayBtn");
+        const musicControls = $("musicControls");
+        const musicToggleBtn = $("musicToggleBtn");
+
+        const voiceBtn = $("voicePlayPause");
+        const bar = $("progressBar");
+        const fill = $("progressFill");
+        const curTimeEl = $("currentTime");
+        const totalTimeEl = $("totalTime");
+
+        /* ---------- floating hearts generator ---------- */
+        function buildFloaters() {
+          const wrap = $("floaters");
+          const colors = [
+            "#f7b6c6",
+            "#f9c9d4",
+            "#f3a0b4",
+            "#fbd6e0",
+            "#f4b8a8",
+          ];
+          const count = 14;
+          for (let i = 0; i < count; i++) {
+            const svg = document.createElementNS(
+              "http://www.w3.org/2000/svg",
+              "svg"
+            );
+            svg.setAttribute("viewBox", "0 0 32 32");
+            const size = 10 + Math.random() * 16;
+            svg.setAttribute("width", size);
+            svg.setAttribute("height", size);
+            svg.style.left = Math.random() * 100 + "%";
+            svg.style.animationDuration = 12 + Math.random() * 12 + "s";
+            svg.style.animationDelay = -Math.random() * 20 + "s";
+            const path = document.createElementNS(
+              "http://www.w3.org/2000/svg",
+              "path"
+            );
+            path.setAttribute(
+              "d",
+              "M16 28s-11-7.2-11-15a6 6 0 0 1 11-3.5A6 6 0 0 1 27 13c0 7.8-11 15-11 15z"
+            );
+            path.setAttribute("fill", colors[i % colors.length]);
+            path.setAttribute("opacity", "0.85");
+            svg.appendChild(path);
+            wrap.appendChild(svg);
+          }
+        }
+
+        /* ---------- apply child data ---------- */
+        function applyChildData() {
+          if (childNameEl) childNameEl.textContent = childName;
+
+          if (childPhoto) {
+            childPhoto.src = childImage;
+            childPhoto.alt = "عکس " + childName;
+            childPhoto.onerror = function () {
+              this.onerror = null;
+              this.src =
+                "data:image/svg+xml;utf8," +
+                encodeURIComponent(
+                  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">' +
+                    '<defs><radialGradient id="g" cx="50%" cy="40%"><stop offset="0%" stop-color="#ffe8ee"/><stop offset="100%" stop-color="#ffd0dc"/></radialGradient></defs>' +
+                    '<circle cx="100" cy="100" r="100" fill="url(#g)"/>' +
+                    '<circle cx="100" cy="82" r="36" fill="#f7b6c6"/>' +
+                    '<circle cx="86" cy="76" r="6" fill="#8e3f54"/><circle cx="114" cy="76" r="6" fill="#8e3f54"/>' +
+                    '<path d="M84 100 q16 16 32 0" stroke="#8e3f54" stroke-width="5" fill="none" stroke-linecap="round"/>' +
+                    '<circle cx="70" cy="60" r="7" fill="#fff" opacity="0.6"/><circle cx="130" cy="60" r="7" fill="#fff" opacity="0.6"/>' +
+                    "</svg>"
+                );
+            };
+          }
+
+          const bgSrc = bgMusic.querySelector("source");
+          if (bgSrc) bgSrc.src = backgroundMusicFile;
+          bgMusic.load();
+
+          const vSrc = voiceAudio.querySelector("source");
+          if (vSrc) vSrc.src = voiceFile;
+          voiceAudio.load();
+        }
+
+        /* ---------- background music ---------- */
+        let musicPlaying = false;
+        let musicInteracted = false;
+        let autoplayTried = false;
+
+        function updateMusicUI(playing) {
+          musicPlaying = playing;
+          if (playing) {
+            musicPlayBtn.style.display = "none";
+            musicControls.style.display = "block";
+            musicToggleBtn.textContent = "⏸️ توقف موسیقی";
+          } else {
+            musicPlayBtn.style.display = "none";
+            musicControls.style.display = "block";
+            musicToggleBtn.textContent = "▶️ پخش موسیقی";
+          }
+        }
+
+        function tryAutoplay() {
+          if (autoplayTried) return;
+          autoplayTried = true;
+          const p = bgMusic.play();
+          if (p && p.then) {
+            p.then(() => {
+              musicInteracted = true;
+              updateMusicUI(true);
+            }).catch(() => {
+              musicPlayBtn.style.display = "inline-flex";
+              musicControls.style.display = "none";
+            });
+          }
+        }
+
+        musicPlayBtn.addEventListener("click", () => {
+          musicInteracted = true;
+          bgMusic
+            .play()
+            .then(() => updateMusicUI(true))
+            .catch(() => {});
+        });
+
+        musicToggleBtn.addEventListener("click", () => {
+          if (musicPlaying) {
+            bgMusic.pause();
+            updateMusicUI(false);
+          } else {
+            bgMusic
+              .play()
+              .then(() => updateMusicUI(true))
+              .catch(() => {});
+          }
+        });
+
+        bgMusic.addEventListener("play", () => updateMusicUI(true));
+        bgMusic.addEventListener("pause", () => updateMusicUI(false));
+
+        /* ---------- voice player ---------- */
+        let voicePlaying = false;
+
+        function fmt(sec) {
+          if (!isFinite(sec) || sec < 0) sec = 0;
+          const m = Math.floor(sec / 60);
+          const s = Math.floor(sec % 60);
+          return m + ":" + (s < 10 ? "0" : "") + s;
+        }
+
+        function paintProgress() {
+          const cur = voiceAudio.currentTime;
+          const dur = voiceAudio.duration;
+          if (dur && isFinite(dur) && dur > 0) {
+            fill.style.width = (cur / dur) * 100 + "%";
+          }
+          curTimeEl.textContent = fmt(cur);
+          if (dur && isFinite(dur)) totalTimeEl.textContent = fmt(dur);
+        }
+
+        voiceAudio.addEventListener("loadedmetadata", () => {
+          totalTimeEl.textContent = fmt(voiceAudio.duration);
+        });
+        voiceAudio.addEventListener("timeupdate", paintProgress);
+        voiceAudio.addEventListener("durationchange", () => {
+          totalTimeEl.textContent = fmt(voiceAudio.duration);
+        });
+
+        voiceBtn.addEventListener("click", () => {
+          if (voicePlaying) {
+            voiceAudio.pause();
+          } else {
+            voiceAudio.play().catch(() => {
+              alert(
+                "فایل صوتی یافت نشد. لطفاً voice.mp3 را کنار فایل HTML قرار دهید."
+              );
+            });
+          }
+        });
+
+        voiceAudio.addEventListener("play", () => {
+          voicePlaying = true;
+          voiceBtn.textContent = "⏸";
+          voiceBtn.setAttribute("aria-label", "توقف");
+        });
+        voiceAudio.addEventListener("pause", () => {
+          voicePlaying = false;
+          voiceBtn.textContent = "▶";
+          voiceBtn.setAttribute("aria-label", "پخش");
+        });
+        voiceAudio.addEventListener("ended", () => {
+          voicePlaying = false;
+          voiceBtn.textContent = "▶";
+          voiceAudio.currentTime = 0;
+          paintProgress();
+        });
+
+        /* click on progress bar to seek */
+        bar.addEventListener("click", (e) => {
+          const rect = bar.getBoundingClientRect();
+          const ratio = Math.min(
+            Math.max((e.clientX - rect.left) / rect.width, 0),
+            1
+          );
+          if (voiceAudio.duration && isFinite(voiceAudio.duration)) {
+            voiceAudio.currentTime = ratio * voiceAudio.duration;
+          }
+        });
+
+        /* ---------- init ---------- */
+        document.addEventListener("DOMContentLoaded", () => {
+          buildFloaters();
+          applyChildData();
+
+          musicPlayBtn.style.display = "inline-flex";
+          musicControls.style.display = "none";
+
+          setTimeout(tryAutoplay, 450);
+
+          bgMusic.addEventListener("error", () => {
+            musicPlayBtn.style.display = "inline-flex";
+            musicControls.style.display = "none";
+          });
+        });
+
+        /* gesture fallback for autoplay */
+        document.body.addEventListener(
+          "click",
+          function once() {
+            if (!musicInteracted && autoplayTried) {
+              bgMusic
+                .play()
+                .then(() => {
+                  musicInteracted = true;
+                  updateMusicUI(true);
+                })
+                .catch(() => {});
+            }
+            document.body.removeEventListener("click", once);
+          },
+          { once: true }
+        );
+      })();
+    </script>
+  </body>
+</html>
